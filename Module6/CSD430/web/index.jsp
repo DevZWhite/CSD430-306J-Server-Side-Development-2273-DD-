@@ -3,7 +3,7 @@
     Professor: Darrell Payne
     Date 11.21.2026
     Class: CSD430 Server-Side Development
-    Description: This page enacts as a landing page for the CSD430 project.
+    Description: This page acts as a landing page for the CSD430 project.
     Any addition to this page will be in the form of additional pages linked as deliverables throughout the duration of the project.
 --%>
 
@@ -12,7 +12,10 @@
     String[][] deliverables = {
         {"Modules 5 and 6: CRUD Read",
          "Pick a Book ID from a dropdown and view that record from the zachary_library_data table, read through a JavaBean.",
-         "selectBook.jsp"}
+         "selectBook.jsp"},
+        {"Module 7: CRUD Create",
+         "Add a new book to the zachary_library_data table with a form, then view every record in a table.",
+         "addBook.jsp"}
     };
 %>
 <!DOCTYPE html>
@@ -36,6 +39,7 @@
 <ul class="links">
     <li>Module 5: Landing Page and Data Creation</li>
     <li>Module 6: Library Interfacing</li>
+    <li>Module 7: Adding Records</li>
 </ul>
 
 <h2>Source Code on GitHub</h2>
@@ -65,7 +69,7 @@
             <% } %>
         </ul>
 
-        <p class="footer">CSD 430 - Modules 5 and 6 - Zachary White </p>
+        <p class="footer">CSD 430 - Modules 5, 6 and 7 - Zachary White</p>
     </div>
 </body>
 </html>

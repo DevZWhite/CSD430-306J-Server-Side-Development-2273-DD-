@@ -5,6 +5,7 @@
     Class: CSD430 Server-Side Development
     CSS: this document is reliable for the style of the displayed webpages within the CSD430 Project.
 */
+
 body {
     font-family: Georgia, serif;
     background: radial-gradient(circle at top, #1d2250 0%, #0f1226 70%);
@@ -51,3 +52,19 @@ tr:hover td { background-color: rgba(143, 211, 255, 0.12); }
 @media (max-width: 600px) { .page { padding: 16px; } table { font-size: 0.85em; } }
 label { color: #ffd479; align-self: center; }
 select { padding: 10px; background: #0f1226; color: #e8e6f0; border: 1px solid #3a4180; border-radius: 6px; }
+
+
+/* Module 7: entry form (addBook.jsp) and success message */
+.entry { display: grid; gap: 26px; max-width: 560px; margin: 24px 0; }
+.entry label { display: block; margin-bottom: 8px; font-weight: bold; }
+.entry input[type="text"], .entry input[type="number"], .entry select {
+    width: 100%; box-sizing: border-box; padding: 12px;
+    background: #0f1226; color: #e8e6f0;
+    border: 1px solid #3a4180; border-radius: 6px; font-size: 1em;
+}
+.entry .hint { font-size: 0.85em; color: #9a98b5; margin-top: 8px; line-height: 1.4; }
+.entry .buttons { display: flex; gap: 12px; margin-top: 8px; }
+.success { color: #8fe3a1; }
+
+/* Make <button> and link-style buttons use the same font and size */
+button, a.button { font-family: inherit; font-size: 1em; line-height: 1.2; }
